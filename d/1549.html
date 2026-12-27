@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <base href="/mifang/">
+    <meta charset="UTF-8">
+        <meta name="renderer" content="webkit">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>A399--全网卤菜资料合集五星级大厨多年整理资料● - 百万餐饮&middot;每日更新</title>
+    <meta name="keywords" content="A399--全网卤菜资料合集五星级大厨多年整理资料●," />
+    <meta name="description" content="A399--全网卤菜资料合集五星级大厨多年整理资料● - " />
+    <meta name="referrer" content="no-referrer">
+    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/index.min.css">
+    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/app.css">
+    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/m.css">
+<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/site-pages.css?v=20260929-5">
+    
+        
+    <style>
+        :root {
+            --theme-color: #3e3e3e;
+            --theme-theme: #133ab3;
+            --theme-background: #fafafa;
+            --theme-other_background: #ffffff;
+        }
+            </style>
+
+<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/reference-home.css?v=20260929-3">
+<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/resource-pages.css?v=20260929-3">
+</head>
+<body class="reference-home reference-resource">
+<div id="app" v-cloak>
+    <div class="headerBox">
+    <div class="bg" ></div>
+    <div class="box">
+        <a href="/mifang/" class="logoBox" >
+                        <div class="title">百万餐饮&middot;每日更新</div>
+                    </a>
+        <div class="search" >
+            <input type="search" v-model="keyword" placeholder="输入关键字进行搜索" aria-label="站内搜索" @keyup.enter="searchBtn" confirm-type="search" enterkeyhint="search"
+                @confirm="searchBtn">
+            <div class="btn" role="button" tabindex="0" aria-label="搜索" @click="searchBtn" @keydown.enter.prevent="searchBtn" @keydown.space.prevent="searchBtn">
+                <i class="iconfont icon-sousuo"></i>
+            </div>
+        </div>
+        <div class="navs">
+            <button type="button" class="site-menu-toggle" :aria-label="drawer ? '关闭菜单' : '打开菜单'" aria-haspopup="dialog" aria-controls="site-menu-dialog"
+                :aria-expanded="drawer" @click="drawer = true">
+                <svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
+                    <path d="M7 5h14M7 12h14M7 19h14M2 5h1M2 12h1M2 19h1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+    </div>
+</div>
+<div class="headerKox"></div>
+
+
+<el-dialog v-model="qcodeVisible" width="300" class="site-contact-dialog" title="联系我们" :close-on-click-modal="true">
+    <div class="site-contact-body" v-pre>
+        <p class="site-contact-empty">联系方式正在更新，请稍后再来查看。</p>    </div>
+</el-dialog>
+
+<el-dialog v-model="layerVisible" width="300">
+    <div class="layerBox">
+        <div class="vname">提交需求</div>
+        <el-input v-model="content" placeholder="请输入你想看的资源信息~" type="textarea" resize='none'></el-input>
+        <div class="vbtn" role="button" tabindex="0" @click="saveBtn" @keydown.enter.prevent="saveBtn" @keydown.space.prevent="saveBtn">提交</div>
+    </div>
+</el-dialog>
+
+<el-dialog id="site-menu-dialog" v-model="drawer" class="site-menu-dialog" modal-class="site-menu-overlay" title="网站菜单"
+    :show-close="false" :close-on-click-modal="true" :close-on-press-escape="true">
+    <div class="site-menu-title" v-pre>百万餐饮&middot;每日更新</div>
+    <nav class="site-menu-links" aria-label="网站导航">
+        <a href="/mifang/" :class="{ active: activeMenu === 'search' }" :aria-current="activeMenu === 'search' ? 'page' : null">搜索</a>
+        <a href="/mifang/hot.html" :class="{ active: activeMenu === 'hot' }" :aria-current="activeMenu === 'hot' ? 'page' : null">热播榜</a>
+        <a href="/mifang/latest.html" :class="{ active: activeMenu === 'latest' }" :aria-current="activeMenu === 'latest' ? 'page' : null">最近更新</a>
+        <a href="/mifang/contact.html" @click.prevent="drawer = false; qcodeVisible = true" :class="{ active: activeMenu === 'contact' }" :aria-current="activeMenu === 'contact' ? 'page' : null">联系我们</a>
+    </nav>
+</el-dialog>
+
+<el-dialog title="" v-model="dialogUrl" class="dialogUrlBox" :close-on-click-modal="false">
+    <div v-loading="dialogLoading" class="dialogUrl" v-if="dialogUrl">
+        <div v-if="dialogItem.showUrl">
+            <div v-show="pc_type!=1">
+                <template v-if="dialogItem.is_type==0">
+                    <div class="title">请使用 <span>夸克APP</span> 扫码获取</div>
+                    <div class="tips">打开夸克APP- 点击搜索框中的相机 - 点击扫码</div>
+                </template>
+                <template v-else-if="dialogItem.is_type==3">
+                    <div class="title">请使用 <span>UC浏览器</span> 扫码获取</div>
+                    <div class="tips">打开UC浏览器- 点击搜索框中的相机 - 点击扫码</div>
+                </template>
+                <template v-else>
+                    <div class="title">请使用 <span>手机扫码</span> 获取</div>
+                    <div class="tips">打开微信APP- 点击右上角 - 选择扫一扫</div>
+                </template>
+                <div class="qrcode" id="qrcode"></div>
+            </div>
+            <div class="nav">
+                <div class="item">
+                    <span class="t">{{dialogItem.title}}</span>
+                </div>
+                <div class="item" v-show="pc_type!=2">
+                    <span>资源地址：</span>
+                    <a :href="dialogItem.showUrl" target="_blank" rel="noopener noreferrer">{{dialogItem.showUrl}}</a>
+                </div>
+            </div>
+        </div>
+        <div v-else-if="!dialogLoading">
+            <div class="title">获取失败</div>
+            <div class="tips" style="color: #FF3F3D;">{{dialogItem.message}}</div>
+        </div>
+        <div class="statement">
+            <div class="content">
+                <p>🔔 声明：本站链接由管理员手动维护或通过 CSV 导入，不存储、不传播任何文件，跳转链接指向网盘官网。</p>
+                <p>文件内容请自行辨别，如发现违规请向网盘平台举报。本站仅供学习交流，无任何收费行为。</p>
+            </div>
+        </div>
+    </div>
+</el-dialog>
+
+    <nav class="top-nav" aria-label="主导航">
+    <div class="top-nav-box">
+        <a class="top-nav-logo" href="/mifang/">
+            <span class="logo-placeholder">MS</span>            <span class="logo-text">
+                <span class="logo-title-row"><span class="logo-name">百万餐饮&middot;每日更新</span><span class="logo-version">Ver2.1</span></span>
+                <span class="logo-subtitle">专业网盘资源搜索分享平台</span>
+            </span>
+        </a>
+        <div class="top-nav-menu">
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'search' }" href="/mifang/">搜索</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'hot' }" href="/mifang/hot.html">热播榜</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'latest' }" href="/mifang/latest.html">最近更新</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'contact' }" href="/mifang/contact.html" @click.prevent="qcodeVisible = true">联系我们</a>
+        </div>
+        <div class="top-nav-actions">
+            <div class="theme-switcher">
+                <button class="theme-switcher-btn" type="button" title="切换主题" aria-label="切换主题" aria-haspopup="true" :aria-expanded="showThemeDropdown" @click.stop="showThemeDropdown = !showThemeDropdown">☀</button>
+                <div class="theme-dropdown" v-if="showThemeDropdown" aria-label="主题选项">
+                    <button type="button" class="theme-option" :class="{ active: currentTheme === 'red' }" @click="switchTheme('red')"><span class="theme-dot red"></span>暖红</button>
+                    <button type="button" class="theme-option" :class="{ active: currentTheme === 'blue' }" @click="switchTheme('blue')"><span class="theme-dot blue"></span>海洋蓝</button>
+                    <button type="button" class="theme-option" :class="{ active: currentTheme === 'green' }" @click="switchTheme('green')"><span class="theme-dot green"></span>森林绿</button>
+                    <button type="button" class="theme-option" :class="{ active: currentTheme === 'dark' }" @click="switchTheme('dark')"><span class="theme-dot dark"></span>暗夜黑</button>
+                </div>
+            </div>
+            <button class="nav-menu-icon" type="button" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="site-menu-dialog" @click="drawer = true"><i class="iconfont icon-caidan"></i></button>
+        </div>
+    </div>
+</nav>
+
+    <main class="resource-container">
+        <nav class="resource-breadcrumb" aria-label="当前位置"><a href="/mifang/">搜索</a><span aria-hidden="true">/</span><span>资源详情</span></nav>
+        <div class="resource-layout">
+            <article class="resource-detail" aria-labelledby="resource-detail-title">
+                <div class="resource-detail-heading">
+                    <div class="resource-detail-intro">
+                        <span class="resource-type-tag">百度网盘</span>
+                        <h1 id="resource-detail-title">国外水果雕花雕刻教程</h1>
+                        <p>其它 · 更新于 2026-10-03</p>
+                    </div>
+                </div>
+                <div class="resource-detail-fields">
+                    <div class="resource-detail-field"><span>资源地址</span><div class="resource-address"><a href="#" @click.prevent="openResource(resourceDetail)">https://pan.baidu.com/s/19eE59a0QWJdNg-3Rb_nV9Q?pwd=8888</a></div></div>
+                    <div class="resource-detail-field"><span>提取码</span><div><strong>8888</strong></div></div>
+                </div>
+                <div class="resource-detail-actions">
+                    <a href="#" class="resource-visit" @click.prevent="openResource(resourceDetail)"><i class="iconfont icon-yun_o" aria-hidden="true"></i> 立即访问</a>
+                    <button type="button" class="resource-copy-button" @click="copyText($event, resourceDetail)"><i class="iconfont icon-fenxiang1" aria-hidden="true"></i> 复制分享链接</button>
+                </div>
+            </article>
+            <aside class="resource-aside" aria-label="相关资源"><h2>相关资源</h2><p class="resource-aside-empty">暂无相关资源</p></aside>
+        </div>
+    </main>
+    <div class="footerBox">
+    <div class="box">
+        <p></p>
+        <p>
+                        <a href="/mifang/sitemap.xml" target="_blank" rel="noopener noreferrer">网站地图</a>
+        </p>
+    </div>
+</div>
+
+</div>
+<script src="/mifang/views/index/news/common/static/js/vue.global.min.js"></script>
+<script src="/mifang/views/index/news/common/static/js/index.full.min.js"></script>
+<script src="/mifang/views/index/news/common/static/js/axios.min.js"></script>
+<script src="/mifang/views/index/news/common/static/js/qrcanvas@3.js"></script>
+<script>const siteData = {"keyword":"","categoryId":0,"selectedDisk":"","appName":"百万餐饮·每日更新","pcType":"0","resourceItems":[],"resourceDetail":{"id":1549,"title":"国外水果雕花雕刻教程","url":"https://pan.baidu.com/s/19eE59a0QWJdNg-3Rb_nV9Q?pwd=8888","code":"8888","is_type":2,"times":"2026-10-03"}};</script>
+<script src="/mifang/assets/detail-app.js"></script>
+
+</body>
+</html>
