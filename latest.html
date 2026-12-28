@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <base href="/mifang/">
+    <base href="/">
     <meta charset="UTF-8">
         <meta name="renderer" content="webkit">
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,10 +9,10 @@
     <meta name="keywords" content="" />
     <meta name="description" content="" />
     <meta name="referrer" content="no-referrer">
-    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/index.min.css">
-    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/app.css">
-    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/m.css">
-<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/site-pages.css?v=20260929-5">
+    <link rel="stylesheet" href="/views/index/news/common/static/css/index.min.css">
+    <link rel="stylesheet" href="/views/index/news/common/static/css/app.css">
+    <link rel="stylesheet" href="/views/index/news/common/static/css/m.css">
+<link rel="stylesheet" href="/views/index/news/common/static/css/site-pages.css?v=20260929-5">
     
         
     <style>
@@ -24,15 +24,15 @@
         }
             </style>
 
-<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/reference-home.css?v=20260929-3">
-<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/collection-modern.css">
+<link rel="stylesheet" href="/views/index/news/common/static/css/reference-home.css?v=20260929-3">
+<link rel="stylesheet" href="/views/index/news/common/static/css/collection-modern.css">
 </head>
 <body class="reference-home reference-collection">
     <div id="app" v-cloak>
         <div class="headerBox">
     <div class="bg" ></div>
     <div class="box">
-        <a href="/mifang/" class="logoBox" >
+        <a href="/" class="logoBox" >
                         <div class="title">配方大全网</div>
                     </a>
         <div class="search" >
@@ -72,10 +72,10 @@
     :show-close="false" :close-on-click-modal="true" :close-on-press-escape="true">
     <div class="site-menu-title" v-pre>配方大全网</div>
     <nav class="site-menu-links" aria-label="网站导航">
-        <a href="/mifang/" :class="{ active: activeMenu === 'search' }" :aria-current="activeMenu === 'search' ? 'page' : null">搜索</a>
-        <a href="/mifang/hot.html" :class="{ active: activeMenu === 'hot' }" :aria-current="activeMenu === 'hot' ? 'page' : null">热播榜</a>
-        <a href="/mifang/latest.html" :class="{ active: activeMenu === 'latest' }" :aria-current="activeMenu === 'latest' ? 'page' : null">最近更新</a>
-        <a href="/mifang/contact.html" @click.prevent="drawer = false; qcodeVisible = true" :class="{ active: activeMenu === 'contact' }" :aria-current="activeMenu === 'contact' ? 'page' : null">联系我们</a>
+        <a href="/" :class="{ active: activeMenu === 'search' }" :aria-current="activeMenu === 'search' ? 'page' : null">搜索</a>
+        <a href="/hot.html" :class="{ active: activeMenu === 'hot' }" :aria-current="activeMenu === 'hot' ? 'page' : null">热播榜</a>
+        <a href="/latest.html" :class="{ active: activeMenu === 'latest' }" :aria-current="activeMenu === 'latest' ? 'page' : null">最近更新</a>
+        <a href="/contact.html" @click.prevent="drawer = false; qcodeVisible = true" :class="{ active: activeMenu === 'contact' }" :aria-current="activeMenu === 'contact' ? 'page' : null">联系我们</a>
     </nav>
 </el-dialog>
 
@@ -122,17 +122,17 @@
 
         <nav class="top-nav" aria-label="主导航">
     <div class="top-nav-box">
-        <a class="top-nav-logo" href="/mifang/">
+        <a class="top-nav-logo" href="/">
             <span class="logo-placeholder">MS</span>            <span class="logo-text">
                 <span class="logo-title-row"><span class="logo-name">配方大全网</span><span class="logo-version">Ver2.1</span></span>
                 <span class="logo-subtitle">专业网盘资源搜索分享平台</span>
             </span>
         </a>
         <div class="top-nav-menu">
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'search' }" href="/mifang/">搜索</a>
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'hot' }" href="/mifang/hot.html">热播榜</a>
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'latest' }" href="/mifang/latest.html">最近更新</a>
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'contact' }" href="/mifang/contact.html" @click.prevent="qcodeVisible = true">联系我们</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'search' }" href="/">搜索</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'hot' }" href="/hot.html">热播榜</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'latest' }" href="/latest.html">最近更新</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'contact' }" href="/contact.html" @click.prevent="qcodeVisible = true">联系我们</a>
         </div>
         <div class="top-nav-actions">
             <div class="theme-switcher">
@@ -154,39 +154,39 @@
                 <h1 id="collection-filter-title" class="collection-filters-title">筛选条件</h1>
                 <div class="collection-filter-row"><span class="collection-filter-label">网盘</span>
                     <nav class="collection-filter-options" aria-label="网盘筛选">
-                        <a href="/mifang/latest.html?cate=0&disk=" class="collection-filter-option active" aria-current="true">全部</a>
-                        <a href="/mifang/latest.html?cate=0&disk=0" class="collection-filter-option ">夸克网盘</a><a href="/mifang/latest.html?cate=0&disk=1" class="collection-filter-option ">阿里云盘</a><a href="/mifang/latest.html?cate=0&disk=2" class="collection-filter-option ">百度网盘</a><a href="/mifang/latest.html?cate=0&disk=3" class="collection-filter-option ">UC网盘</a><a href="/mifang/latest.html?cate=0&disk=4" class="collection-filter-option ">迅雷网盘</a>
+                        <a href="/latest.html?cate=0&disk=" class="collection-filter-option active" aria-current="true">全部</a>
+                        <a href="/latest.html?cate=0&disk=0" class="collection-filter-option ">夸克网盘</a><a href="/latest.html?cate=0&disk=1" class="collection-filter-option ">阿里云盘</a><a href="/latest.html?cate=0&disk=2" class="collection-filter-option ">百度网盘</a><a href="/latest.html?cate=0&disk=3" class="collection-filter-option ">UC网盘</a><a href="/latest.html?cate=0&disk=4" class="collection-filter-option ">迅雷网盘</a>
                     </nav></div>
                 <div class="collection-filter-row"><span class="collection-filter-label">分类</span>
                     <nav class="collection-filter-options" aria-label="资源分类筛选">
-                        <a href="/mifang/latest.html?disk=&cate=0" class="collection-filter-option active" aria-current="true">全部</a>
+                        <a href="/latest.html?disk=&cate=0" class="collection-filter-option active" aria-current="true">全部</a>
                     </nav></div>
             </section>
             <section class="collection-results" aria-labelledby="collection-title">
                 <header class="collection-results-header">
                     <div class="collection-tabs" role="navigation" aria-label="榜单视图">
-                        <a id="collection-title" href="/mifang/hot.html" class="collection-tab">热播榜</a>
-                        <a href="/mifang/latest.html" class="collection-tab active" aria-current="page">最近更新</a>
+                        <a id="collection-title" href="/hot.html" class="collection-tab">热播榜</a>
+                        <a href="/latest.html" class="collection-tab active" aria-current="page">最近更新</a>
                     </div>
                     <span class="collection-total">共 21411 条资源</span>
                 </header>
-                <ol class="collection-latest-list" start="1"><li><a class="collection-latest-item" href="/mifang/d/21421.html"><span class="collection-latest-number top-three">1</span><span class="collection-latest-info"><span class="collection-latest-title">cocl可乐 全新爆品｜咖啡树莓榴莲草莓布朗尼芝士梅森罐子</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21420.html"><span class="collection-latest-number top-three">2</span><span class="collection-latest-info"><span class="collection-latest-title">故乡园烤鸭烹饪教学全套视频资料</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21419.html"><span class="collection-latest-number top-three">3</span><span class="collection-latest-info"><span class="collection-latest-title">整套配方技术</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21418.html"><span class="collection-latest-number">4</span><span class="collection-latest-info"><span class="collection-latest-title">特色山东炒鸡学到就是赚到、炒鸡秘制粉、炒鸡秘制酱、炒鸡料油、炒鸡秘制酱汁。</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21417.html"><span class="collection-latest-number">5</span><span class="collection-latest-info"><span class="collection-latest-title">小魔女 津田阳子曲奇烹饪教学</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21416.html"><span class="collection-latest-number">6</span><span class="collection-latest-info"><span class="collection-latest-title">九种馒头做法配方技术教程</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21415.html"><span class="collection-latest-number">7</span><span class="collection-latest-info"><span class="collection-latest-title">?温度和鲨鱼面包教室 11天全能班烘焙课程</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21414.html"><span class="collection-latest-number">8</span><span class="collection-latest-info"><span class="collection-latest-title">合集大全2（及时扫码加微防链接和谐）</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21413.html"><span class="collection-latest-number">9</span><span class="collection-latest-info"><span class="collection-latest-title">00种咖啡特调精选《100 coffee menu kopi》</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21412.html"><span class="collection-latest-number">10</span><span class="collection-latest-info"><span class="collection-latest-title">9套商用版速冻麻球，油炸麻团做法步骤，实体店资料配方揭秘</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21411.html"><span class="collection-latest-number">11</span><span class="collection-latest-info"><span class="collection-latest-title">合集大全1（及时扫码加微防止链接和谐）</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21410.html"><span class="collection-latest-number">12</span><span class="collection-latest-info"><span class="collection-latest-title">邹峰三种口味吊烧鸡技术脆皮烧鸡技术配方</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21409.html"><span class="collection-latest-number">13</span><span class="collection-latest-info"><span class="collection-latest-title">鸡尾酒·全套技术配方(网红爆品)原价5000</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21408.html"><span class="collection-latest-number">14</span><span class="collection-latest-info"><span class="collection-latest-title">佟小鹤--经典料理酱焖茄子配方技术</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21407.html"><span class="collection-latest-number">15</span><span class="collection-latest-info"><span class="collection-latest-title">合集大全3（及时扫码加微防止链接和谐）</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21406.html"><span class="collection-latest-number">16</span><span class="collection-latest-info"><span class="collection-latest-title">轻甜蛋糕翻糖手绘课程</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21405.html"><span class="collection-latest-number">17</span><span class="collection-latest-info"><span class="collection-latest-title">网红小奥要努力水果茶配方完整版</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21404.html"><span class="collection-latest-number">18</span><span class="collection-latest-info"><span class="collection-latest-title">原哥晋南胡辣汤水煎包</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21403.html"><span class="collection-latest-number">19</span><span class="collection-latest-info"><span class="collection-latest-title">面包烘焙书合集，38本全</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/mifang/d/21402.html"><span class="collection-latest-number">20</span><span class="collection-latest-info"><span class="collection-latest-title">【10套牛肉粉技术配方】秘制技术商用配方，做法步骤教程资料</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li></ol>
+                <ol class="collection-latest-list" start="1"><li><a class="collection-latest-item" href="/d/21421.html"><span class="collection-latest-number top-three">1</span><span class="collection-latest-info"><span class="collection-latest-title">cocl可乐 全新爆品｜咖啡树莓榴莲草莓布朗尼芝士梅森罐子</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21420.html"><span class="collection-latest-number top-three">2</span><span class="collection-latest-info"><span class="collection-latest-title">故乡园烤鸭烹饪教学全套视频资料</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21419.html"><span class="collection-latest-number top-three">3</span><span class="collection-latest-info"><span class="collection-latest-title">整套配方技术</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21418.html"><span class="collection-latest-number">4</span><span class="collection-latest-info"><span class="collection-latest-title">特色山东炒鸡学到就是赚到、炒鸡秘制粉、炒鸡秘制酱、炒鸡料油、炒鸡秘制酱汁。</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21417.html"><span class="collection-latest-number">5</span><span class="collection-latest-info"><span class="collection-latest-title">小魔女 津田阳子曲奇烹饪教学</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21416.html"><span class="collection-latest-number">6</span><span class="collection-latest-info"><span class="collection-latest-title">九种馒头做法配方技术教程</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21415.html"><span class="collection-latest-number">7</span><span class="collection-latest-info"><span class="collection-latest-title">?温度和鲨鱼面包教室 11天全能班烘焙课程</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21414.html"><span class="collection-latest-number">8</span><span class="collection-latest-info"><span class="collection-latest-title">合集大全2（及时扫码加微防链接和谐）</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21413.html"><span class="collection-latest-number">9</span><span class="collection-latest-info"><span class="collection-latest-title">00种咖啡特调精选《100 coffee menu kopi》</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21412.html"><span class="collection-latest-number">10</span><span class="collection-latest-info"><span class="collection-latest-title">9套商用版速冻麻球，油炸麻团做法步骤，实体店资料配方揭秘</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21411.html"><span class="collection-latest-number">11</span><span class="collection-latest-info"><span class="collection-latest-title">合集大全1（及时扫码加微防止链接和谐）</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21410.html"><span class="collection-latest-number">12</span><span class="collection-latest-info"><span class="collection-latest-title">邹峰三种口味吊烧鸡技术脆皮烧鸡技术配方</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21409.html"><span class="collection-latest-number">13</span><span class="collection-latest-info"><span class="collection-latest-title">鸡尾酒·全套技术配方(网红爆品)原价5000</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21408.html"><span class="collection-latest-number">14</span><span class="collection-latest-info"><span class="collection-latest-title">佟小鹤--经典料理酱焖茄子配方技术</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21407.html"><span class="collection-latest-number">15</span><span class="collection-latest-info"><span class="collection-latest-title">合集大全3（及时扫码加微防止链接和谐）</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21406.html"><span class="collection-latest-number">16</span><span class="collection-latest-info"><span class="collection-latest-title">轻甜蛋糕翻糖手绘课程</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21405.html"><span class="collection-latest-number">17</span><span class="collection-latest-info"><span class="collection-latest-title">网红小奥要努力水果茶配方完整版</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21404.html"><span class="collection-latest-number">18</span><span class="collection-latest-info"><span class="collection-latest-title">原哥晋南胡辣汤水煎包</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21403.html"><span class="collection-latest-number">19</span><span class="collection-latest-info"><span class="collection-latest-title">面包烘焙书合集，38本全</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li><li><a class="collection-latest-item" href="/d/21402.html"><span class="collection-latest-number">20</span><span class="collection-latest-info"><span class="collection-latest-title">【10套牛肉粉技术配方】秘制技术商用配方，做法步骤教程资料</span><span class="collection-latest-meta"><span class="collection-latest-tag">百度网盘</span><span>更新于 2026-12-21</span></span></span><span class="collection-latest-action">查看</span></a></li></ol>
             </section>
         </main>
         <div class="footerBox">
     <div class="box">
         <p></p>
         <p>
-                        <a href="/mifang/sitemap.xml" target="_blank" rel="noopener noreferrer">网站地图</a>
+                        <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer">网站地图</a>
         </p>
     </div>
 </div>
 
     </div>
-    <script src="/mifang/views/index/news/common/static/js/vue.global.min.js"></script>
-<script src="/mifang/views/index/news/common/static/js/index.full.min.js"></script>
-<script src="/mifang/views/index/news/common/static/js/axios.min.js"></script>
-<script src="/mifang/views/index/news/common/static/js/qrcanvas@3.js"></script>
+    <script src="/views/index/news/common/static/js/vue.global.min.js"></script>
+<script src="/views/index/news/common/static/js/index.full.min.js"></script>
+<script src="/views/index/news/common/static/js/axios.min.js"></script>
+<script src="/views/index/news/common/static/js/qrcanvas@3.js"></script>
 <script>
     // Encode data as JSON values, never as JavaScript strings or template expressions.
     // JSON_HEX_TAG also prevents a resource title from closing this script element.
@@ -353,6 +353,6 @@
     }).use(ElementPlus).mount('#app');
 </script>
 
-    <script src="/mifang/assets/local-site.js"></script>
+    <script src="/assets/local-site.js"></script>
 </body>
 </html>

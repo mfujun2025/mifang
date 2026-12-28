@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <base href="/mifang/">
+    <base href="/">
     <meta charset="UTF-8">
         <meta name="renderer" content="webkit">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>A399--全网卤菜资料合集五星级大厨多年整理资料● - 百万餐饮&middot;每日更新</title>
+    <title>A399--全网卤菜资料合集五星级大厨多年整理资料● - 配方大全网</title>
     <meta name="keywords" content="A399--全网卤菜资料合集五星级大厨多年整理资料●," />
     <meta name="description" content="A399--全网卤菜资料合集五星级大厨多年整理资料● - " />
     <meta name="referrer" content="no-referrer">
-    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/index.min.css">
-    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/app.css">
-    <link rel="stylesheet" href="/mifang/views/index/news/common/static/css/m.css">
-<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/site-pages.css?v=20260929-5">
+    <link rel="stylesheet" href="/views/index/news/common/static/css/index.min.css">
+    <link rel="stylesheet" href="/views/index/news/common/static/css/app.css">
+    <link rel="stylesheet" href="/views/index/news/common/static/css/m.css">
+<link rel="stylesheet" href="/views/index/news/common/static/css/site-pages.css?v=20260929-5">
     
         
     <style>
@@ -24,16 +24,16 @@
         }
             </style>
 
-<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/reference-home.css?v=20260929-3">
-<link rel="stylesheet" href="/mifang/views/index/news/common/static/css/resource-pages.css?v=20260929-3">
+<link rel="stylesheet" href="/views/index/news/common/static/css/reference-home.css?v=20260929-3">
+<link rel="stylesheet" href="/views/index/news/common/static/css/resource-pages.css?v=20260929-3">
 </head>
 <body class="reference-home reference-resource">
 <div id="app" v-cloak>
     <div class="headerBox">
     <div class="bg" ></div>
     <div class="box">
-        <a href="/mifang/" class="logoBox" >
-                        <div class="title">百万餐饮&middot;每日更新</div>
+        <a href="/" class="logoBox" >
+                        <div class="title">配方大全网</div>
                     </a>
         <div class="search" >
             <input type="search" v-model="keyword" placeholder="输入关键字进行搜索" aria-label="站内搜索" @keyup.enter="searchBtn" confirm-type="search" enterkeyhint="search"
@@ -70,12 +70,12 @@
 
 <el-dialog id="site-menu-dialog" v-model="drawer" class="site-menu-dialog" modal-class="site-menu-overlay" title="网站菜单"
     :show-close="false" :close-on-click-modal="true" :close-on-press-escape="true">
-    <div class="site-menu-title" v-pre>百万餐饮&middot;每日更新</div>
+    <div class="site-menu-title" v-pre>配方大全网</div>
     <nav class="site-menu-links" aria-label="网站导航">
-        <a href="/mifang/" :class="{ active: activeMenu === 'search' }" :aria-current="activeMenu === 'search' ? 'page' : null">搜索</a>
-        <a href="/mifang/hot.html" :class="{ active: activeMenu === 'hot' }" :aria-current="activeMenu === 'hot' ? 'page' : null">热播榜</a>
-        <a href="/mifang/latest.html" :class="{ active: activeMenu === 'latest' }" :aria-current="activeMenu === 'latest' ? 'page' : null">最近更新</a>
-        <a href="/mifang/contact.html" @click.prevent="drawer = false; qcodeVisible = true" :class="{ active: activeMenu === 'contact' }" :aria-current="activeMenu === 'contact' ? 'page' : null">联系我们</a>
+        <a href="/" :class="{ active: activeMenu === 'search' }" :aria-current="activeMenu === 'search' ? 'page' : null">搜索</a>
+        <a href="/hot.html" :class="{ active: activeMenu === 'hot' }" :aria-current="activeMenu === 'hot' ? 'page' : null">热播榜</a>
+        <a href="/latest.html" :class="{ active: activeMenu === 'latest' }" :aria-current="activeMenu === 'latest' ? 'page' : null">最近更新</a>
+        <a href="/contact.html" @click.prevent="drawer = false; qcodeVisible = true" :class="{ active: activeMenu === 'contact' }" :aria-current="activeMenu === 'contact' ? 'page' : null">联系我们</a>
     </nav>
 </el-dialog>
 
@@ -122,17 +122,17 @@
 
     <nav class="top-nav" aria-label="主导航">
     <div class="top-nav-box">
-        <a class="top-nav-logo" href="/mifang/">
+        <a class="top-nav-logo" href="/">
             <span class="logo-placeholder">MS</span>            <span class="logo-text">
-                <span class="logo-title-row"><span class="logo-name">百万餐饮&middot;每日更新</span><span class="logo-version">Ver2.1</span></span>
+                <span class="logo-title-row"><span class="logo-name">配方大全网</span><span class="logo-version">Ver2.1</span></span>
                 <span class="logo-subtitle">专业网盘资源搜索分享平台</span>
             </span>
         </a>
         <div class="top-nav-menu">
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'search' }" href="/mifang/">搜索</a>
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'hot' }" href="/mifang/hot.html">热播榜</a>
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'latest' }" href="/mifang/latest.html">最近更新</a>
-            <a class="nav-menu-item" :class="{ active: activeMenu === 'contact' }" href="/mifang/contact.html" @click.prevent="qcodeVisible = true">联系我们</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'search' }" href="/">搜索</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'hot' }" href="/hot.html">热播榜</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'latest' }" href="/latest.html">最近更新</a>
+            <a class="nav-menu-item" :class="{ active: activeMenu === 'contact' }" href="/contact.html" @click.prevent="qcodeVisible = true">联系我们</a>
         </div>
         <div class="top-nav-actions">
             <div class="theme-switcher">
@@ -150,7 +150,7 @@
 </nav>
 
     <main class="resource-container">
-        <nav class="resource-breadcrumb" aria-label="当前位置"><a href="/mifang/">搜索</a><span aria-hidden="true">/</span><span>资源详情</span></nav>
+        <nav class="resource-breadcrumb" aria-label="当前位置"><a href="/">搜索</a><span aria-hidden="true">/</span><span>资源详情</span></nav>
         <div class="resource-layout">
             <article class="resource-detail" aria-labelledby="resource-detail-title">
                 <div class="resource-detail-heading">
@@ -176,18 +176,18 @@
     <div class="box">
         <p></p>
         <p>
-                        <a href="/mifang/sitemap.xml" target="_blank" rel="noopener noreferrer">网站地图</a>
+                        <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer">网站地图</a>
         </p>
     </div>
 </div>
 
 </div>
-<script src="/mifang/views/index/news/common/static/js/vue.global.min.js"></script>
-<script src="/mifang/views/index/news/common/static/js/index.full.min.js"></script>
-<script src="/mifang/views/index/news/common/static/js/axios.min.js"></script>
-<script src="/mifang/views/index/news/common/static/js/qrcanvas@3.js"></script>
-<script>const siteData = {"keyword":"","categoryId":0,"selectedDisk":"","appName":"百万餐饮·每日更新","pcType":"0","resourceItems":[],"resourceDetail":{"id":310,"title":"香草甜品  复古裱花蛋糕课程","url":"https://pan.baidu.com/s/1ZciLs1Kuc5D3p1QjKYalrg?pwd=8888","code":"8888","is_type":2,"times":"2026-10-02"}};</script>
-<script src="/mifang/assets/detail-app.js"></script>
+<script src="/views/index/news/common/static/js/vue.global.min.js"></script>
+<script src="/views/index/news/common/static/js/index.full.min.js"></script>
+<script src="/views/index/news/common/static/js/axios.min.js"></script>
+<script src="/views/index/news/common/static/js/qrcanvas@3.js"></script>
+<script>const siteData = {"keyword":"","categoryId":0,"selectedDisk":"","appName":"配方大全网","pcType":"0","resourceItems":[],"resourceDetail":{"id":310,"title":"香草甜品  复古裱花蛋糕课程","url":"https://pan.baidu.com/s/1ZciLs1Kuc5D3p1QjKYalrg?pwd=8888","code":"8888","is_type":2,"times":"2026-10-02"}};</script>
+<script src="/assets/detail-app.js"></script>
 
 </body>
 </html>
