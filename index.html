@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
         <meta name="renderer" content="webkit">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>百万餐饮&middot;每日更新</title>
+    <title>配方大全网</title>
     <meta name="keywords" content="" />
     <meta name="description" content="" />
     <meta name="referrer" content="no-referrer">
@@ -34,7 +34,7 @@
     <div class="bg" :style="{ opacity: elementOpacity }" ></div>
     <div class="box">
         <a href="/mifang/" class="logoBox" :style="{ opacity: elementOpacity }" >
-                        <div class="title">百万餐饮&middot;每日更新</div>
+                        <div class="title">配方大全网</div>
                     </a>
         <div class="search" :style="{ opacity: elementOpacity }" >
             <input type="search" v-model="keyword" placeholder="输入关键字进行搜索" aria-label="站内搜索" @keyup.enter="searchBtn" confirm-type="search" enterkeyhint="search"
@@ -71,7 +71,7 @@
 
 <el-dialog id="site-menu-dialog" v-model="drawer" class="site-menu-dialog" modal-class="site-menu-overlay" title="网站菜单"
     :show-close="false" :close-on-click-modal="true" :close-on-press-escape="true">
-    <div class="site-menu-title" v-pre>百万餐饮&middot;每日更新</div>
+    <div class="site-menu-title" v-pre>配方大全网</div>
     <nav class="site-menu-links" aria-label="网站导航">
         <a href="/mifang/" :class="{ active: activeMenu === 'search' }" :aria-current="activeMenu === 'search' ? 'page' : null">搜索</a>
         <a href="/mifang/hot.html" :class="{ active: activeMenu === 'hot' }" :aria-current="activeMenu === 'hot' ? 'page' : null">热播榜</a>
@@ -125,7 +125,7 @@
     <div class="top-nav-box">
         <a class="top-nav-logo" href="/mifang/">
             <span class="logo-placeholder">MS</span>            <span class="logo-text">
-                <span class="logo-title-row"><span class="logo-name">百万餐饮&middot;每日更新</span><span class="logo-version">Ver2.1</span></span>
+                <span class="logo-title-row"><span class="logo-name">配方大全网</span><span class="logo-version">Ver2.1</span></span>
                 <span class="logo-subtitle">专业网盘资源搜索分享平台</span>
             </span>
         </a>
@@ -242,7 +242,7 @@
 <script>
     // Encode data as JSON values, never as JavaScript strings or template expressions.
     // JSON_HEX_TAG also prevents a resource title from closing this script element.
-    const siteData = {"keyword":"","categoryId":0,"selectedDisk":"","appName":"百万餐饮·每日更新","pcType":"0","resourceItems":[],"resourceDetail":null};
+    const siteData = {"keyword":"","categoryId":0,"selectedDisk":"","appName":"配方大全网","pcType":"0","resourceItems":[],"resourceDetail":null};
     const { createApp, ref, nextTick, onMounted, onUnmounted } = Vue;
     const { ElMessage } = ElementPlus;
     const app = createApp({

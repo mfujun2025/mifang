@@ -31,7 +31,7 @@
   function copyItem(item) {
     var text = '标题：' + (item.title || '') + '\n链接：' + (item.url || '');
     if (item.code) text += '\n提取码：' + item.code;
-    text += '\n由【百万餐饮·每日更新 ' + location.hostname + '】提供网盘分享链接';
+    text += '\n由【配方大全网】提供网盘分享链接';
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(function () { alert('复制成功'); });
     } else {
@@ -176,7 +176,7 @@
       bindDynamicActions(host, slice, q);
       var input = host.querySelector('.search-input-box input');
       if (input && q) input.value = q;
-      document.title = (q ? q + ' - ' : '') + '百万餐饮·每日更新';
+      document.title = (q ? q + ' - ' : '') + '配方大全网';
     } else if (path === 'hot.html' || path === 'latest.html') {
       var isHot = path === 'hot.html';
       var disk2 = qs('disk');
